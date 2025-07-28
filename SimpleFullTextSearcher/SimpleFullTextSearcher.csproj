@@ -89,6 +89,7 @@
     <Compile Include="FileSearcher\EventArgs\FoundInfoEventArgs.cs" />
     <Compile Include="FileSearcher\EventArgs\SearchInfoEventArgs.cs" />
     <Compile Include="FileSearcher\EventArgs\ThreadEndedEventArgs.cs" />
+    <Compile Include="FileSearcher\Helpers\Exporter.cs" />
     <Compile Include="FileSearcher\Helpers\FullTextSearchHelper.cs" />
     <Compile Include="FileSearcher\Helpers\IconHelper.cs" />
     <Compile Include="FileSearcher\Searcher.cs" />

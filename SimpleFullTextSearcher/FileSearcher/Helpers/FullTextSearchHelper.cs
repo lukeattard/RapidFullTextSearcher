@@ -76,7 +76,9 @@ namespace SimpleFullTextSearcher.FileSearcher.Helpers
 
                     if (run.Text.IndexOf(text, StringComparison.OrdinalIgnoreCase) >= 0)
                         return true;
+
                 }
+
             }
             catch (Exception)
             {
